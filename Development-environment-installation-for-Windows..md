@@ -9,7 +9,7 @@
 * Go to MySQL Administration. Create database mafia.
 * Open command line. Go to the directory where your downloaded file mafiawor_mafia.sql is located.
 * Run: 
-C:/>mysql -u root mafia < mafiawor_mafia.sql
+mysql -u root mafia < mafiawor_mafia.sql
 * It should create all the database tables and fill them with data.
 * Go to directory C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings\js\src.
 * Run compile-debug.bat.
