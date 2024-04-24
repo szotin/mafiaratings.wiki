@@ -3,8 +3,8 @@
 * Clone [mafiaratings.git](https://github.com/szotin/mafiaratings) to C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects. Cloning should create mafiaratings directory inside projects.
 * Make sure mysql.exe (C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\binaries\mysql\bin\mysql.exe) is in the search path.
 * Download and extract file [mafia_data.zip](https://mafiaratings.com/downloads/mafia_data.zip)
-* This file contains directory pics and sql script mafiawor_mafia.sql.
-* Copy directory pics to C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings.
+* This file contains directories pics and sounds. It also contains sql script mafiawor_mafia.sql.
+* Copy directories pics and sounds to C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings.
 * Open local administration tools web site http://127.0.0.1/home/
 * Go to MySQL Administration. Create database mafia.
 * Open command line. Go to the directory where your downloaded file mafiawor_mafia.sql is located.
