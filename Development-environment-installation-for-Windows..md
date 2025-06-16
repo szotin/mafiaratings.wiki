@@ -13,6 +13,11 @@ mysql -u root mafia < mafiawor_mafia.sql
 * It should create all the database tables and fill them with data.
 * Go to directory C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings\js\src.
 * Run compile-debug.bat.
+* Go to directory C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings\include.
+* Create file google_geo_key.php with the next content:
+`<?php
+define('GOOGLE_API_KEY', '');
+?>
+`
 * Open: http://127.0.0.1/projects/mafiaratings
-* The site should be fully functional now.
 * Source files are in C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings
