@@ -2,7 +2,7 @@
 * Download and install [EasyPHP 14.1](https://www.easyphp.org/save-easyphp-devservervc11-latest.php).
 * Clone [mafiaratings.git](https://github.com/szotin/mafiaratings) to C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects. Cloning should create mafiaratings directory inside projects.
 * Make sure mysql.exe (C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\binaries\mysql\bin\mysql.exe) is in the search path.
-* Download and extract file [mafia_data.zip](https://mafiaratings.com/downloads/mafia_data.zip)
+* Download and extract file [mafia_data.zip](https://mafiaratings.com/downloads/mafia_data.zip). You have to contact me (szotin@gmail.com) to get access to this file.
 * This file contains directories pics and sounds. It also contains sql script mafiawor_mafia.sql.
 * Copy directories pics and sounds to C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings.
 * Open local administration tools web site http://127.0.0.1/home/
