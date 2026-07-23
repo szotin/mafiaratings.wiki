@@ -5,6 +5,7 @@
 * Run EasyPHP and make sure the dashboard is accessible. In the dashboard run HTTP and DB servers. Make sure 127.0.0.1 is accessible. Note that most likely you need to run EasyPHP as administrator.
 * Run create_sample_db.bat in the mafiaratings root directory.
 * Check that the MySQL database mafia with all tables is created. 
-* Go to directory C:\Program Files (x86)\EasyPHP-DevServer-14.1VC9\data\localweb\projects\mafiaratings\js\src.
+* Go to the directory mafiaratings\js\src.
 * Run compile-debug.bat.
-* The site should be working at URL: http:/127.0.0.1/mafiaratings
+* The site should be working at URL: http:/127.0.0.1/mafiaratings with sample data.
+* All users can login with password 1. User Admin has all possible permissions. Admin password is the same: 1.
